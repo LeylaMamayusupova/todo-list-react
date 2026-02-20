@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg-color: #F7F7F7;
+  --text-color: #252525;
+  --container-bg: #FFFFFF;
+  --primary-color: #6C63FF;
+  --border-color: #6C63FF;
+  --icon-color: #CDCDCD;
+  --modal-overlay: rgba(0, 0, 0, 0.5);
+  --item-shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Mode Variables */
+.dark {
+  --bg-color: #252525;
+  --text-color: #F7F7F7;
+  --container-bg: #1E1E1E;
+  --primary-color: #6C63FF;
+  --border-color: #F7F7F7;
+  --icon-color: #F7F7F7;
+  --modal-overlay: rgba(255, 255, 255, 0.1);
+  --item-shadow: rgba(0, 0, 0, 0.5);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kanit", sans-serif;
+  /* background-color bu yerda berilmaydi, aks holda hamma narsani buzadi */
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  position: relative;
+  min-height: 100vh;
+}
+
+.too {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.form {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--primary-color);
+  background: var(--bg-color);
+  border-radius: 10px;
+  padding: 5px 15px;
+  transition: 0.3s;
+}
+
+.inputs {
+  width: 100%;
+  border: none;
+  font-size: 16px;
+  padding: 10px 0;
+  background: transparent;
+  outline: none;
+  color: var(--text-color);
+}
+
+.form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--primary-color);
+}
+
+.darkmode {
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  background: var(--primary-color);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.darkmode:hover {
+  opacity: 0.8;
+}
+.darkmode ion-icon{
+    transition: 0.3s all linear;
+}
+.darkmode ion-icon:hover{
+  transform: rotate(190deg);
+
+}
+ol {
+  list-style: none;
+  height: 60vh;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+ol::-webkit-scrollbar {
+  width: 6px;
+}
+ol::-webkit-scrollbar-thumb {
+  background-color: var(--primary-color);
+  border-radius: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 4px 10px var(--item-shadow);
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 18px;
+  margin-bottom: 15px;
+  background: var(--container-bg);
+  transition: 0.3s;
+}
+
+.tt {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.custom-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary-color);
+  cursor: pointer;
+}
+
+.btnp {
+  display: flex;
+  gap: 15px;
+}
+
+.pancil {
+  font-size: 22px;
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+  color: var(--icon-color);
+  transition: 0.3s all ease;
+}
+
+.edit-icon:hover { color: var(--primary-color); }
+.trash-icon:hover { color: #ff4d4f; }
+
+.modal {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--modal-overlay);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  backdrop-filter: blur(3px);
+}
+
+.modalForm {
+  width: 90%;
+  max-width: 500px;
+  background: var(--container-bg);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.modalForm h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.modalForm input {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  margin-bottom: 30px;
+  border: 1px solid var(--primary-color);
+  border-radius: 8px;
+  background: var(--bg-color);
+  color: var(--text-color);
+  outline: none;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.btns button {
+  flex: 1;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.cancel-btn {
+  background: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+}
+
+.apply-btn {
+  background: var(--primary-color);
+  color: white;
+}
+
+.cancel-btn:hover { background: var(--primary-color); color: white; }
+.apply-btn:hover { opacity: 0.9; }
+
+.empty-state {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.empty-state img {
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.empty-state p {
+  font-size: 18px;
+  color: var(--icon-color);
+}
+
+.btn-add {
+  position: absolute;
+  bottom: 40px;
+  right: -250px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: white;
+  font-size: 80px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0px 5px 15px rgba(108, 99, 255, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.btn-add:hover {
+  transform: scale(1.1);
+}
